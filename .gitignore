@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# YOLO weights (auto-downloaded by ultralytics)
+*.pt
+*.onnx
+*.engine
+
+# PyInstaller
+build/
+build2/
+dist/
+dist2/
+*.spec.bak
+
+# Outputs and logs
+output/
+*.bvh
+*.fbx
+*.log
+build_log*.txt
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project-specific
+.claude/
